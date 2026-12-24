@@ -29,72 +29,7 @@ Zde popsané zapojení je už třetí iterací:
 | **GPIO35** | Snímač hladiny – signál | analog. vstup | ADC1, útlum 12 dB → rozsah cca 0–3,1 V |
 
 ### Schéma zapojení
-[![Schéma](foto/schematic.svg)](foto/schematic.svg)
-
-#### Vstupní napájení
-
-```
-                    ┌───────────────┐
-VCC IN ──────┬──────┤ IN        OUT ├────── +5 V
-             │ +    │   DC/DC 5 V   │
-            === C1  │               │
-             │      │      GND      │
-             │      └───────┬───────┘
-GND ─────────┴──────────────┴────────────── GND
-```
-
-#### Tlačítko (GPIO22)
-
-```
-                 +3V3 (z LDO ESP32 modulu)
-                   │
-               [ 2.2 kΩ ]  R1
-                   │             R2
-Tlačítko ──────────┴─────[ 1 kΩ ]────┬────────────────── GPIO22
-                                     │       │
-                               D1 [ TVS ]   === C2
-                                     │       │  100 nF
-GND  ────────────────────────────────┴───────┴────────── GND
-```
-
-#### Snímač hladiny (GPIO35)
-
-```
-                         +3V3 (z LDO ESP32 modulu)
-                           │
-                         ──┴── K
-                           ▲    D2 1N4148
-                    R3     │   A
-Snímač ──────[ 1 kΩ ]──────┼──────────────── GPIO35
-hladiny vody               │
-                           │
-                         ──┴── K
-                           ▲    D3 1N4148
-                           │   A
-GND ───────────────────────┴──────────────── GND sondy
-```
-
-#### Spínání relé (GPIO4)
-
-```
-                          +5 V (napájení relé)
-                             │
-                   ┌─────────┴─────────┐
-                   │                   │
-                 ──┴── K             ┌─┴─┐
-                   ▲    D4 1N4007    │   │  RE1 (cívka relé)
-                   │   A             │   │
-                   │                 └─┬─┘
-                   └─────────┬─────────┘
-                             │
-                             │ C (kolektor)
-        R4                 │╱
-GPIO4 ──[ 2.2 kΩ ]──┬──────┤   T1 BC337 (NPN)
-                    │      │↘
-             R5 [ 2.2 kΩ ]   │ E (emitor)
-                    │        │
-GND ────────────────┴────────┴
-```
+[![Schéma](foto/schematic_water_level_sensor.svg)](foto/schematic_water_level_sensor.svg)
 
 ### BOM
 
