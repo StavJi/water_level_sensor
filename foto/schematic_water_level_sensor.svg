@@ -1,0 +1,307 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1140" width="1800" height="1140" font-family="DejaVu Sans,Verdana,Arial,sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><title>Snímač hladiny vody – schéma zapojení</title><rect width="1800" height="1140" fill="#fff"/>
+<text x="40" y="46" font-size="28" fill="#23272e" text-anchor="start" font-weight="700">Snímač hladiny vody s ovládáním čerpadla</text>
+<text x="738" y="46" font-size="15" fill="#555" text-anchor="start">ESP32 + W5500 Ethernet + tlakový snímač 0–3 m + relé 230 V</text>
+<rect x="30" y="70" width="650" height="330" rx="8" fill="none" stroke="#b9bec7" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="44" y="94" font-size="16" fill="#23272e" text-anchor="start" font-weight="700">Vstup 24 V a napájení 5 V</text>
+<rect x="60" y="180" width="70" height="80" rx="0" fill="#fff" stroke="#a3262a" stroke-width="2.4"/>
+<path d="M130 200L150 200" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="123" y="204" font-size="12" fill="#23272e" text-anchor="end">+</text>
+<path d="M130 240L150 240" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="123" y="244" font-size="12" fill="#23272e" text-anchor="end">−</text>
+<text x="95" y="170" font-size="13" fill="#23272e" text-anchor="middle">J1</text>
+<text x="95" y="280" font-size="12" fill="#2b56b5" text-anchor="middle">24 V DC</text>
+<path d="M150 240L170 240" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170 240L170 248" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158 248L182 248" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 200L370 200" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M250 200L250 170" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M250 170L250 156" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M243 162L250 152L257 162" fill="none" stroke="#a3262a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="147" font-size="13" fill="#a3262a" text-anchor="middle" font-weight="700">+24V</text>
+<path d="M250 200L250 240.0" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M250 250.0L250 290" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M264 237.0V242.0H236V237.0Z" fill="#fff" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236 250.0H264" fill="none" stroke="#a3262a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M256 228.0h8M260 224.0v8" fill="none" stroke="#a3262a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="243.0" font-size="13" fill="#23272e" text-anchor="start">C1</text>
+<text x="270" y="258.0" font-size="12" fill="#2b56b5" text-anchor="start">470 µF / 35 V</text>
+<path d="M250 290L250 298" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238 298L262 298" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="390" y="165" width="120" height="80" rx="0" fill="#fff" stroke="#a3262a" stroke-width="2.4"/>
+<path d="M390 200L370 200" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="397" y="204" font-size="12" fill="#23272e" text-anchor="start">IN+</text>
+<path d="M510 200L530 200" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="503" y="204" font-size="12" fill="#23272e" text-anchor="end">OUT+</text>
+<path d="M450 245V265" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="238" font-size="11" fill="#23272e" text-anchor="middle">GND</text>
+<path d="M450 265L450 273" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M438 273L462 273" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="138" font-size="13" fill="#23272e" text-anchor="middle">M2</text>
+<text x="450" y="154" font-size="12" fill="#2b56b5" text-anchor="middle">modul LM2596 (24 V → 5 V)</text>
+<path d="M530 200L610 200L610 170" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M610 170L610 156" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M603 162L610 152L617 162" fill="none" stroke="#a3262a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="610" y="147" font-size="13" fill="#a3262a" text-anchor="middle" font-weight="700">+5V</text>
+<rect x="700" y="70" width="1070" height="330" rx="8" fill="none" stroke="#b9bec7" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="714" y="94" font-size="16" fill="#23272e" text-anchor="start" font-weight="700">Spínání čerpadla (relé)</text>
+<path d="M1190 85V385" fill="none" stroke="#c2410c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text x="1178" y="380" font-size="12.5" fill="#a3262a" text-anchor="end" font-weight="700">5 V DC</text>
+<text x="1204" y="380" font-size="12.5" fill="#c2410c" text-anchor="start" font-weight="700">230 V AC</text>
+<path d="M810 300L802 290H720V310H802Z" fill="#fff" stroke="#6b3fa0" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="763.0" y="304.5" font-size="12.5" fill="#6b3fa0" text-anchor="middle">ČERPADLO</text>
+<path d="M810 300L832.0 300" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M868.0 300L890 300" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M832.0 293H868.0V307H832.0Z" fill="#fff" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="850.0" y="288" font-size="13" fill="#23272e" text-anchor="middle">R4</text>
+<text x="850.0" y="323" font-size="12" fill="#2b56b5" text-anchor="middle">2,2 kΩ</text>
+<path d="M890 300L960 300" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M920 300L920 313.0" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M920 349.0L920 362" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M913 313.0H927V349.0H913Z" fill="#fff" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="906" y="329.0" font-size="13" fill="#23272e" text-anchor="end">R5</text>
+<text x="906" y="344.0" font-size="12" fill="#2b56b5" text-anchor="end">2,2 kΩ</text>
+<path d="M920 362L920 370" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M908 370L932 370" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="982" cy="300" r="21" fill="none" stroke="#a3262a" stroke-width="1.8"/>
+<path d="M960 300H974" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M974 287V313" fill="none" stroke="#a3262a" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M974 294L990 283V260" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M974 306L990 317V340" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M988.01 315.63L978.04 314.24L983.14 306.82Z" fill="#a3262a" stroke="#a3262a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1010" y="298" font-size="13" fill="#23272e" text-anchor="start">T1</text>
+<text x="1010" y="313" font-size="12" fill="#2b56b5" text-anchor="start">BC337-25</text>
+<path d="M990 340L990 348" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M978 348L1002 348" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M990 260L990 245" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M990 245L1080 245L1080 235" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M990 155L990 191.0" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M990 209.0L990 245" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M981 209.0H999L990 191.0Z" fill="#fff" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M980 191.0H1000" fill="none" stroke="#a3262a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="970" y="198.0" font-size="13" fill="#23272e" text-anchor="end">D4</text>
+<text x="970" y="213.0" font-size="12" fill="#2b56b5" text-anchor="end">1N4007</text>
+<path d="M990 155L1080 155L1080 165" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1035 155L1035 150" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1035 150L1035 136" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1028 142L1035 132L1042 142" fill="none" stroke="#a3262a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1035" y="127" font-size="13" fill="#a3262a" text-anchor="middle" font-weight="700">+5V</text>
+<path d="M1080 165V180M1080 220V235" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1060 180H1100V220H1060Z" fill="#fff" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1060 214L1100 186" fill="none" stroke="#a3262a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1108" y="197" font-size="13" fill="#23272e" text-anchor="start">RE1</text>
+<text x="1108" y="212" font-size="12" fill="#2b56b5" text-anchor="start">cívka 5 V</text>
+<text x="1086" y="174" font-size="10" fill="#666" text-anchor="start">A1</text>
+<text x="1086" y="232" font-size="10" fill="#666" text-anchor="start">A2</text>
+<rect x="1230" y="165" width="80" height="150" rx="0" fill="#fff" stroke="#a3262a" stroke-width="2.4"/>
+<text x="1270" y="155" font-size="13" fill="#23272e" text-anchor="middle">J2</text>
+<text x="1270" y="335" font-size="12" fill="#2b56b5" text-anchor="middle">síť 230 V</text>
+<rect x="1640" y="165" width="90" height="150" rx="0" fill="#fff" stroke="#a3262a" stroke-width="2.4"/>
+<text x="1685" y="155" font-size="13" fill="#23272e" text-anchor="middle">X1</text>
+<text x="1685" y="335" font-size="12" fill="#2b56b5" text-anchor="middle">zásuvka čerpadla</text>
+<path d="M1310 190L1330 190" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1303" y="194" font-size="12" fill="#23272e" text-anchor="end">L</text>
+<path d="M1640 190L1620 190" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1647" y="194" font-size="12" fill="#23272e" text-anchor="start">L</text>
+<path d="M1310 245L1330 245" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1303" y="249" font-size="12" fill="#23272e" text-anchor="end">N</text>
+<path d="M1640 245L1620 245" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1647" y="249" font-size="12" fill="#23272e" text-anchor="start">N</text>
+<path d="M1310 290L1330 290" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1303" y="294" font-size="12" fill="#23272e" text-anchor="end">PE</text>
+<path d="M1640 290L1620 290" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1647" y="294" font-size="12" fill="#23272e" text-anchor="start">PE</text>
+<path d="M1330 245L1620 245" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1330 290L1620 290" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1330 190L1420 190" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1530 190L1620 190" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1420 190H1447M1503 190H1530" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1453 189L1497 163" fill="none" stroke="#a3262a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1503 160H1519" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1450" cy="190" r="3" fill="#fff" stroke="#a3262a" stroke-width="1.8"/>
+<circle cx="1500" cy="190" r="3" fill="#fff" stroke="#a3262a" stroke-width="1.8"/>
+<circle cx="1500" cy="160" r="3" fill="#fff" stroke="#a3262a" stroke-width="1.8"/>
+<text x="1436" y="204" font-size="10" fill="#666" text-anchor="middle">11</text>
+<text x="1514" y="204" font-size="10" fill="#666" text-anchor="middle">14</text>
+<text x="1524" y="164" font-size="10" fill="#666" text-anchor="start">12</text>
+<text x="1470" y="126" font-size="13" fill="#23272e" text-anchor="middle">RE1</text>
+<text x="1470" y="142" font-size="12" fill="#2b56b5" text-anchor="middle">Finder 40.61, 16 A</text>
+<rect x="30" y="420" width="650" height="270" rx="8" fill="none" stroke="#b9bec7" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="44" y="444" font-size="16" fill="#23272e" text-anchor="start" font-weight="700">Tlačítko – ruční ovládání</text>
+<path d="M100 600L80 600L80 640" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 640L80 648" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M68 648L92 648" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 600H134M166 600H200M132 591H168M150 591V582M143 582H157" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="134" cy="600" r="3" fill="#fff" stroke="#a3262a" stroke-width="1.8"/>
+<circle cx="166" cy="600" r="3" fill="#fff" stroke="#a3262a" stroke-width="1.8"/>
+<text x="150" y="577" font-size="13" fill="#23272e" text-anchor="middle">S1</text>
+<path d="M200 600L340 600" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290 520L290 542.0" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290 578.0L290 600" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M283 542.0H297V578.0H283Z" fill="#fff" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="304" y="558.0" font-size="13" fill="#23272e" text-anchor="start">R1</text>
+<text x="304" y="573.0" font-size="12" fill="#2b56b5" text-anchor="start">2,2 kΩ</text>
+<path d="M290 520L290 506" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M283 512L290 502L297 512" fill="none" stroke="#a3262a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="290" y="497" font-size="13" fill="#a3262a" text-anchor="middle" font-weight="700">+3V3</text>
+<path d="M340 600L362.0 600" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M398.0 600L420 600" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M362.0 593H398.0V607H362.0Z" fill="#fff" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380.0" y="588" font-size="13" fill="#23272e" text-anchor="middle">R2</text>
+<text x="380.0" y="623" font-size="12" fill="#2b56b5" text-anchor="middle">1 kΩ</text>
+<path d="M420 600L880 600" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M460 600L460 616.0" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M460 634.0L460 650" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M451 634.0H469L460 616.0Z" fill="#fff" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450 616.0H470M470 616.0l5 -5M450 616.0l-5 5" fill="none" stroke="#a3262a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="480" y="623.0" font-size="13" fill="#23272e" text-anchor="start">D1</text>
+<text x="480" y="638.0" font-size="12" fill="#2b56b5" text-anchor="start">PESD3V3S1UL</text>
+<path d="M460 650L460 658" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M448 658L472 658" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M590 600L590 620.0" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M590 630.0L590 650" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M576 620.0H604" fill="none" stroke="#a3262a" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M576 630.0H604" fill="none" stroke="#a3262a" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="610" y="623.0" font-size="13" fill="#23272e" text-anchor="start">C2</text>
+<text x="610" y="638.0" font-size="12" fill="#2b56b5" text-anchor="start">100 nF</text>
+<path d="M590 650L590 658" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M578 658L602 658" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="710" width="650" height="320" rx="8" fill="none" stroke="#b9bec7" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="44" y="734" font-size="16" fill="#23272e" text-anchor="start" font-weight="700">Snímač hladiny</text>
+<rect x="60" y="790" width="130" height="160" rx="0" fill="#fff" stroke="#a3262a" stroke-width="2.4"/>
+<path d="M190 820L210 820" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="183" y="824" font-size="12" fill="#23272e" text-anchor="end">+5V</text>
+<path d="M190 870L210 870" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="183" y="874" font-size="12" fill="#23272e" text-anchor="end">OUT</text>
+<path d="M190 920L210 920" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="183" y="924" font-size="12" fill="#23272e" text-anchor="end">GND</text>
+<text x="125" y="780" font-size="13" fill="#23272e" text-anchor="middle">B1</text>
+<text x="72" y="866" font-size="12" fill="#2b56b5" text-anchor="start">0–3 m →</text>
+<text x="72" y="882" font-size="12" fill="#2b56b5" text-anchor="start">0–3,3 V</text>
+<path d="M210 820L230 820L230 800" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230 800L230 786" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M223 792L230 782L237 792" fill="none" stroke="#a3262a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="230" y="777" font-size="13" fill="#a3262a" text-anchor="middle" font-weight="700">+5V</text>
+<path d="M210 920L230 920" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230 920L230 928" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M218 928L242 928" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210 870L280 870" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M280 870L302.0 870" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M338.0 870L360 870" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M302.0 863H338.0V877H302.0Z" fill="#fff" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320.0" y="858" font-size="13" fill="#23272e" text-anchor="middle">R3</text>
+<text x="320.0" y="893" font-size="12" fill="#2b56b5" text-anchor="middle">1 kΩ</text>
+<path d="M360 870L880 870" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450 800L450 826.0" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450 844.0L450 870" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M441 844.0H459L450 826.0Z" fill="#fff" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440 826.0H460" fill="none" stroke="#a3262a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="833.0" font-size="13" fill="#23272e" text-anchor="start">D2</text>
+<text x="470" y="848.0" font-size="12" fill="#2b56b5" text-anchor="start">1N4148</text>
+<path d="M450 800L450 786" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M443 792L450 782L457 792" fill="none" stroke="#a3262a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="777" font-size="13" fill="#a3262a" text-anchor="middle" font-weight="700">+3V3</text>
+<path d="M450 870L450 896.0" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450 914.0L450 940" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M441 914.0H459L450 896.0Z" fill="#fff" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440 896.0H460" fill="none" stroke="#a3262a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="903.0" font-size="13" fill="#23272e" text-anchor="start">D3</text>
+<text x="470" y="918.0" font-size="12" fill="#2b56b5" text-anchor="start">1N4148</text>
+<path d="M450 940L450 948" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M438 948L462 948" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="700" y="420" width="1070" height="610" rx="8" fill="none" stroke="#b9bec7" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="714" y="444" font-size="16" fill="#23272e" text-anchor="start" font-weight="700">Mikrokontrolér a Ethernet</text>
+<rect x="900" y="500" width="240" height="480" rx="0" fill="#fff" stroke="#a3262a" stroke-width="2.4"/>
+<text x="1020" y="800" font-size="14" fill="#23272e" text-anchor="middle" font-weight="700">M1</text>
+<text x="1020" y="818" font-size="13" fill="#2b56b5" text-anchor="middle">ESP32 DevKit</text>
+<text x="1020" y="834" font-size="12" fill="#2b56b5" text-anchor="middle">LaskaKit, WROOM-32</text>
+<path d="M900 540L880 540" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="907" y="544" font-size="12" fill="#23272e" text-anchor="start">VCC (5 V)</text>
+<path d="M880 540L820 540L820 520" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M820 520L820 506" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M813 512L820 502L827 512" fill="none" stroke="#a3262a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="820" y="497" font-size="13" fill="#a3262a" text-anchor="middle" font-weight="700">+5V</text>
+<path d="M900 600L880 600" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="907" y="604" font-size="12" fill="#23272e" text-anchor="start">GPIO22</text>
+<path d="M900 740L880 740" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="907" y="744" font-size="12" fill="#23272e" text-anchor="start">3V3</text>
+<path d="M880 740L820 740L820 720" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M820 720L820 706" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M813 712L820 702L827 712" fill="none" stroke="#a3262a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="820" y="697" font-size="13" fill="#a3262a" text-anchor="middle" font-weight="700">+3V3</text>
+<path d="M900 870L880 870" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="907" y="874" font-size="12" fill="#23272e" text-anchor="start">GPIO35</text>
+<path d="M900 940L880 940" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="907" y="944" font-size="12" fill="#23272e" text-anchor="start">GND</text>
+<path d="M880 940L850 940" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M850 940L850 948" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M838 948L862 948" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1370" y="500" width="150" height="310" rx="0" fill="#fff" stroke="#a3262a" stroke-width="2.4"/>
+<text x="1445" y="712" font-size="14" fill="#23272e" text-anchor="middle" font-weight="700">M3</text>
+<text x="1445" y="730" font-size="13" fill="#2b56b5" text-anchor="middle">W5500 Lite</text>
+<path d="M1140 540L1160 540" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1133" y="544" font-size="12" fill="#23272e" text-anchor="end">GPIO18</text>
+<path d="M1370 540L1350 540" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1377" y="544" font-size="12" fill="#23272e" text-anchor="start">SCLK</text>
+<path d="M1160 540L1350 540" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1140 580L1160 580" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1133" y="584" font-size="12" fill="#23272e" text-anchor="end">GPIO23</text>
+<path d="M1370 580L1350 580" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1377" y="584" font-size="12" fill="#23272e" text-anchor="start">MOSI</text>
+<path d="M1160 580L1350 580" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1140 620L1160 620" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1133" y="624" font-size="12" fill="#23272e" text-anchor="end">GPIO19</text>
+<path d="M1370 620L1350 620" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1377" y="624" font-size="12" fill="#23272e" text-anchor="start">MISO</text>
+<path d="M1160 620L1350 620" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1140 680L1160 680" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1133" y="684" font-size="12" fill="#23272e" text-anchor="end">GPIO33</text>
+<path d="M1370 680L1350 680" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1377" y="684" font-size="12" fill="#23272e" text-anchor="start">CS</text>
+<path d="M1160 680L1350 680" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1140 720L1160 720" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1133" y="724" font-size="12" fill="#23272e" text-anchor="end">GPIO27</text>
+<path d="M1370 720L1350 720" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1377" y="724" font-size="12" fill="#23272e" text-anchor="start">INT</text>
+<path d="M1160 720L1350 720" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1140 760L1160 760" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1133" y="764" font-size="12" fill="#23272e" text-anchor="end">GPIO16</text>
+<path d="M1370 760L1350 760" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1377" y="764" font-size="12" fill="#23272e" text-anchor="start">RST</text>
+<path d="M1160 760L1350 760" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1255" y="530" font-size="11" fill="#666" text-anchor="middle">SPI 8 MHz</text>
+<path d="M1140 870L1160 870" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1133" y="874" font-size="12" fill="#23272e" text-anchor="end">GPIO4</text>
+<path d="M1160 870L1168 860H1250V880H1168Z" fill="#fff" stroke="#6b3fa0" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1207.0" y="874.5" font-size="12.5" fill="#6b3fa0" text-anchor="middle">ČERPADLO</text>
+<path d="M1520 540L1540 540" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1513" y="544" font-size="12" fill="#23272e" text-anchor="end">3V3</text>
+<path d="M1540 540L1570 540L1570 520" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1570 520L1570 506" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1563 512L1570 502L1577 512" fill="none" stroke="#a3262a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1570" y="497" font-size="13" fill="#a3262a" text-anchor="middle" font-weight="700">+3V3</text>
+<path d="M1520 770L1540 770" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1513" y="774" font-size="12" fill="#23272e" text-anchor="end">GND</text>
+<path d="M1540 770L1570 770" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1570 770L1570 778" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1558 778L1582 778" fill="none" stroke="#a3262a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1520 655L1540 655" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1513" y="659" font-size="12" fill="#23272e" text-anchor="end">RJ45</text>
+<path d="M1540 655L1630 655" fill="none" stroke="#1c7a3e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1650" y="620" width="90" height="70" rx="0" fill="#fff" stroke="#a3262a" stroke-width="2.4"/>
+<path d="M1650 655L1630 655" fill="none" stroke="#a3262a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1657" y="659" font-size="12" fill="#23272e" text-anchor="start">LAN</text>
+<text x="1695" y="610" font-size="12" fill="#2b56b5" text-anchor="middle">switch</text>
+<text x="1585" y="645" font-size="11" fill="#666" text-anchor="middle">UTP</text>
+<text x="44" y="1062" font-size="14" fill="#c2410c" text-anchor="start" font-weight="700">! Na svorkách J2, X1 a kontaktech RE1 je síťové napětí 230 V AC. Před zásahem odpojte přívod. Výstup M2 nastavte trimrem na 5 V ještě před připojením ESP32.</text>
+<text x="44" y="1088" font-size="14" fill="#444" text-anchor="start">S1 je aktivní v LOW. Čerpadlo běží při GPIO4 = HIGH. GPIO35 je pouze vstup (ADC1). R2 + D1 + C2 a R3 + D2 + D3 chrání vstupy ESP32 před přepětím na dlouhých vodičích.</text>
+<text x="44" y="1114" font-size="14" fill="#444" text-anchor="start">+3V3 dodává LDO na desce ESP32. Všechny symboly GND jsou propojené, stejně tak shodně pojmenované štítky a napájecí šipky.</text>
+<circle cx="250" cy="200" r="4" fill="#1c7a3e"/>
+<circle cx="920" cy="300" r="4" fill="#1c7a3e"/>
+<circle cx="990" cy="245" r="4" fill="#1c7a3e"/>
+<circle cx="990" cy="155" r="4" fill="#1c7a3e"/>
+<circle cx="1035" cy="155" r="4" fill="#1c7a3e"/>
+<circle cx="290" cy="600" r="4" fill="#1c7a3e"/>
+<circle cx="460" cy="600" r="4" fill="#1c7a3e"/>
+<circle cx="590" cy="600" r="4" fill="#1c7a3e"/>
+<circle cx="450" cy="870" r="4" fill="#1c7a3e"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjMjcyNzRiNC0wM2YzLTQ1NjctYWNiMi02NTEyYzA4NjRiZGEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFi2o3Y5+UFgOP5smTOI/GMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMDk2OTIzNS01NTViLTRjZjUtODJmOC00N2EwMzAwZTJiOGRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoFDcmcfVxyggJWXW12PX5KgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggVJDBAhGBG+KBjMPYmKCXXoFRs9wU7ddoehkqDisO4hqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPLAqfo1BsvYXjKYK8LWdz4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFPTGyfUoxrH3R+S8sXFIzh8Mt+zEHkXp0vd8rOGVo6qZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GYYTZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMyNzI3NGI0LTAzZjMtNDU2Ny1hY2IyLTY1MTJjMDg2NGJkYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmEwMjllYzM1LWNiYTktNGRjMi1iNDk1LTE4ZDNjMWRmYzQ1N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBUkMECEYEb4oGMw9iYoJdegVGz3BTt12h6GSoOKw7iGqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJ2gm7TwNAYhLx04NgMhdJuShS/DF9RF2y0CN2fYRjReiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggCwkiCGYw8Dq8cTbhrk3CwBflHEg5XTxk5zg9RINt6Jl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKkisVZBAPiOhroEo+7hBzn+93+3rQfXzvvippHabu6vfNqc4gnn4JkD2IFuOhqHpftEkQuBYSDKI5vFBhA8D/U=</c2pa:manifest></metadata></svg>
