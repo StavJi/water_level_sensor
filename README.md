@@ -29,6 +29,9 @@ Zde popsané zapojení je už třetí iterací:
 | **GPIO35** | Snímač hladiny – signál | analog. vstup | ADC1, útlum 12 dB → rozsah cca 0–3,1 V |
 
 ### Schéma zapojení
+
+<br>
+
 [![Schéma](foto/schematic_water_level_sensor.svg)](foto/schematic_water_level_sensor.svg)
 
 ### BOM
