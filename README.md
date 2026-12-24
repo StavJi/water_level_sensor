@@ -25,10 +25,11 @@ Zde popsané zapojení je už třetí iterací:
 | **GPIO27** | W5500 **INT** | vstup | přerušení |
 | **GPIO16** | W5500 **RST** | výstup | reset modulu |
 | **GPIO4**  | Relé **IN** | výstup | **HIGH = čerpadlo běží** |
-| **GPIO22** | Tlačítko | vstup | aktivní v **LOW** (tlačítko proti GND), nutný externí pull-up 10 kΩ |
+| **GPIO22** | Tlačítko | vstup | aktivní v **LOW** (tlačítko proti GND), nutný externí pull-up 2k2 |
 | **GPIO35** | Snímač hladiny – signál | analog. vstup | ADC1, útlum 12 dB → rozsah cca 0–3,1 V |
 
 ### Schéma zapojení
+[![Schéma](foto/schematic.svg)](foto/schematic.svg)
 
 #### Vstupní napájení
 
@@ -103,12 +104,12 @@ GND ────────────────┴────────�
 - 2× D2, D3 [dioda 1N4148](https://www.gme.cz/v/1487018/semtech-1n4148-dioda)
 - 1x D4 [dioda 1N4007](https://www.gme.cz/v/1493670/1n4007-dioda)
 - 1x D1 [TVS](https://cz.mouser.com/cs/ProductDetail/Nexperia/PESD3V3S1UL315?qs=LOCUfHb8d9vQ9koc%252Bm8kRA%3D%3D)
-- 2× T1 [tranzistor BC337](https://www.gme.cz/v/1485969/semtech-bc337-25-bipolarni-tranzistor)
+- 1× T1 [tranzistor BC337](https://www.gme.cz/v/1485969/semtech-bc337-25-bipolarni-tranzistor)
 - 1× C2 [kondenzátor 100 nF](https://www.gme.cz/v/1489676/hitano-ck-100n-50v-x7r-rm508-10-keramicky-kondenzator)
 - 1× C1 [kondenzátor 470 µF / 35 V](https://www.gme.cz/v/1489656/hitano-ce-470u-35vit-hit-esx-10x20-rm5-bulk-elektrolyticky-kondenzator)
 - Rezistory
    - 3x R4, R5, R1 2.2 kΩ [Rezistor](https://www.gme.cz/v/1487405/gym-cym-rm-2k2-06w-1-0207-metalizovany-rezistor)
-   - 1x R2, R3 1 kΩ [Rezistor](https://www.gme.cz/v/1486228/gym-cym-rm-1k-06w-1-0207-metalizovany-rezistor)
+   - 2x R2, R3 1 kΩ [Rezistor](https://www.gme.cz/v/1486228/gym-cym-rm-1k-06w-1-0207-metalizovany-rezistor)
 - Svorky WAGO
   - 3× [oranžová](https://www.gme.cz/v/1499108/wago-256-746-svorkovnice-1pol-roztec-508mm-24a-320v-vstup-45-pruzina)
   - 3× [světle šedá](https://www.gme.cz/v/1499111/wago-256-401-svorkovnice-1pol-roztec-508mm-24a-320v-vstup-45-pruzina)
